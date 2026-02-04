@@ -1,0 +1,21 @@
+{
+  "name": "bloom-icons",
+  "displayName": "Bloom Icons",
+  "description": "A simple, elegant icon theme for VSCode.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.108.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Bloom Icons",
+        "uiTheme": "vs",
+        "path": "./themes/Bloom Icons-color-theme.json"
+      }
+    ]
+  }
+}
